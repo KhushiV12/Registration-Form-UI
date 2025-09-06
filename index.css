@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    position: relative;
+    background-image: url('background.jpeg'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    width: 100%;
+    height: 100%;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6); 
+    z-index: 0;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(74, 8, 75, 0.8); 
+    z-index: 3; 
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+}
+
+.navbar ul li {
+    padding: 0 10px;
+}
+
+.navbar ul li a {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 30px;
+    font-family: "Dancing Script", cursive;
+}
+
+
+.header, .content {
+    position: relative;
+    z-index: 1; 
+}
+
+.header {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: aliceblue;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    font-family: "Monoton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: aliceblue;
+    font-size: 25mm;
+}
+
+.content {
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+#tagline{
+    font-size: 10mm;
+    font-family: "Dancing Script", cursive;
+}
+
+#RegisterNow{
+background-color: #d950e8; /* Orange */
+  border: none;
+  color: white;
+  padding: 10px 24px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 7mm;
+  font-family: "Dancing Script", cursive;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 50px;
+  box-shadow: 0 0 20px rgb(252, 252, 252);
+}
+
+.bottom-navbar {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(74, 8, 75, 0.8); 
+    z-index: 3; 
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+.bottom-navbar ul {
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+}
+
+.bottom-navbar ul li {
+    padding: 0 10px;
+}
+
+.bottom-navbar ul li a {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 30px;
+    font-family: "Dancing Script", cursive;
+}
+
+@media screen and (max-width: 850px) {
+    .navbar ul {
+        gap: 10px;
+        text-align: center;
+    }
+    .navbar ul li a, 
+    .bottom-navbar ul li a {
+        font-size: 25px;
+    }                                                                                                                   
+
+    #tagline{
+        font-size: 6mm;
+    }
+
+    .header .container .h1{
+        font-size: 15mm;
+}
+
+@media screen and (max-width: 500px) {
+    .navbar, .bottom-navbar {
+        flex-wrap: wrap;
+        padding: 5px 0;
+    }
+    .navbar ul, .bottom-navbar ul {
+        gap: 5px;
+    }
+    #RegisterNow {
+        font-size: 5mm;
+        padding: 8px 16px;
+    }
+
+    #tagline{
+        font-size: 4mm;
+    }
+
+    .header .container .h1{
+        font-size: 10mm;  
+    }
+}
+}
